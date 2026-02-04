@@ -1,0 +1,11 @@
+title: Expedient Software Manifesto
+description: A philosophy for pragmatic software development
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Exclude files from processing
+exclude:
+  - .agents/
+  - .cursor/
+  - README.md
