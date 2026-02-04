@@ -1,6 +1,6 @@
 ---
 layout: default
-title: The Expedient Software Manifesto
+title: The Manifesto
 ---
 
 # The Expedient Software Manifesto
@@ -54,5 +54,3 @@ Expedient Software enables us to be more agile, reduce waste, and capture value
 that would otherwise be lost to perfectionism. By accepting thoughtful
 compromises, we free resources for where enterprise standards truly matter while
 still benefiting from innovative solutions that work.
-
-_Use with understanding. Deploy with purpose. Benefit with clarity._
