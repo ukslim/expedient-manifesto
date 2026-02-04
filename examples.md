@@ -1,3 +1,8 @@
+---
+layout: default
+title: Expedient Software Examples
+---
+
 # Expedient Software Examples: Financial Advice Company
 
 _The following are hypothetical examples to illustrate the types of Expedient

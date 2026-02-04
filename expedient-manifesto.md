@@ -1,3 +1,8 @@
+---
+layout: default
+title: The Expedient Software Manifesto
+---
+
 # The Expedient Software Manifesto
 
 ## What is Expedient Software?
