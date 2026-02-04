@@ -65,3 +65,5 @@ edge cases, but speeds up monthly expense processing significantly.
 _Each example delivers genuine internal value while clearly requiring user
 tolerance for limitations, technical workarounds, and potential sudden
 unavailability._
+
+{% include version.html %}

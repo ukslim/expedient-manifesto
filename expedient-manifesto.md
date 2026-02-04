@@ -54,3 +54,5 @@ Expedient Software enables us to be more agile, reduce waste, and capture value
 that would otherwise be lost to perfectionism. By accepting thoughtful
 compromises, we free resources for where enterprise standards truly matter while
 still benefiting from innovative solutions that work.
+
+{% include version.html %}
